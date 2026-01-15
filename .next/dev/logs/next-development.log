@@ -1,0 +1,156 @@
+[00:00:02.663] Server  LOG     ✓ Ready in 1708ms
+[00:00:27.211] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:18.786] Server  LOG     ✓ Compiled in 134ms
+[00:09:20.815] Server  LOG     ✓ Compiled in 95ms
+[00:09:22.906] Server  LOG     ✓ Compiled in 132ms
+[00:09:24.015] Browser ERROR   ./app/page.js:20:10
+Ecmascript file had an error
+  18 |   const [newDeptName, setNewDeptName] = useState('');
+  19 |   const [isCreatingDept, setIsCreatingDept] = useState(false);
+> 20 |   const [isCreatingDept, setIsCreatingDept] = useState(false);
+     |          ^^^^^^^^^^^^^^
+  21 |   const [departments, setDepartments] = useState([]); // List for Manage Departments
+  22 |
+  23 |   // View Modal State
+
+the name `isCreatingDept` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/page.js [Client Component Browser]
+    ./app/page.js [Server Component]
+
+  Client Component SSR:
+    ./app/page.js [Client Component SSR]
+    ./app/page.js [Server Component]
+[00:09:24.015] Browser ERROR   ./app/page.js:20:26
+Ecmascript file had an error
+  18 |   const [newDeptName, setNewDeptName] = useState('');
+  19 |   const [isCreatingDept, setIsCreatingDept] = useState(false);
+> 20 |   const [isCreatingDept, setIsCreatingDept] = useState(false);
+     |                          ^^^^^^^^^^^^^^^^^
+  21 |   const [departments, setDepartments] = useState([]); // List for Manage Departments
+  22 |
+  23 |   // View Modal State
+
+the name `setIsCreatingDept` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/page.js [Client Component Browser]
+    ./app/page.js [Server Component]
+
+  Client Component SSR:
+    ./app/page.js [Client Component SSR]
+    ./app/page.js [Server Component]
+[00:09:33.764] Server  LOG     ✓ Compiled in 95ms
+[00:09:34.013] Browser ERROR   ./app/page.js:20:10
+Ecmascript file had an error
+  18 |   const [newDeptName, setNewDeptName] = useState('');
+  19 |   const [isCreatingDept, setIsCreatingDept] = useState(false);
+> 20 |   const [isCreatingDept, setIsCreatingDept] = useState(false);
+     |          ^^^^^^^^^^^^^^
+  21 |   const [departments, setDepartments] = useState([]); // List for Manage Departments
+  22 |
+  23 |   // View Modal State
+
+the name `isCreatingDept` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/page.js [Client Component Browser]
+    ./app/page.js [Server Component]
+
+  Client Component SSR:
+    ./app/page.js [Client Component SSR]
+    ./app/page.js [Server Component]
+[00:09:34.013] Browser ERROR   ./app/page.js:20:26
+Ecmascript file had an error
+  18 |   const [newDeptName, setNewDeptName] = useState('');
+  19 |   const [isCreatingDept, setIsCreatingDept] = useState(false);
+> 20 |   const [isCreatingDept, setIsCreatingDept] = useState(false);
+     |                          ^^^^^^^^^^^^^^^^^
+  21 |   const [departments, setDepartments] = useState([]); // List for Manage Departments
+  22 |
+  23 |   // View Modal State
+
+the name `setIsCreatingDept` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/page.js [Client Component Browser]
+    ./app/page.js [Server Component]
+
+  Client Component SSR:
+    ./app/page.js [Client Component SSR]
+    ./app/page.js [Server Component]
+[00:09:36.332] Server  LOG     ✓ Compiled in 235ms
+[00:09:37.024] Browser ERROR   ./app/page.js:20:10
+Ecmascript file had an error
+  18 |   const [newDeptName, setNewDeptName] = useState('');
+  19 |   const [isCreatingDept, setIsCreatingDept] = useState(false);
+> 20 |   const [isCreatingDept, setIsCreatingDept] = useState(false);
+     |          ^^^^^^^^^^^^^^
+  21 |   const [departments, setDepartments] = useState([]); // List for Manage Departments
+  22 |
+  23 |   // View Modal State
+
+the name `isCreatingDept` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/page.js [Client Component Browser]
+    ./app/page.js [Server Component]
+
+  Client Component SSR:
+    ./app/page.js [Client Component SSR]
+    ./app/page.js [Server Component]
+[00:09:37.024] Browser ERROR   ./app/page.js:20:26
+Ecmascript file had an error
+  18 |   const [newDeptName, setNewDeptName] = useState('');
+  19 |   const [isCreatingDept, setIsCreatingDept] = useState(false);
+> 20 |   const [isCreatingDept, setIsCreatingDept] = useState(false);
+     |                          ^^^^^^^^^^^^^^^^^
+  21 |   const [departments, setDepartments] = useState([]); // List for Manage Departments
+  22 |
+  23 |   // View Modal State
+
+the name `setIsCreatingDept` is defined multiple times
+
+Import traces:
+  Client Component Browser:
+    ./app/page.js [Client Component Browser]
+    ./app/page.js [Server Component]
+
+  Client Component SSR:
+    ./app/page.js [Client Component SSR]
+    ./app/page.js [Server Component]
+[00:09:49.101] Server  LOG     ✓ Compiled in 106ms
+[00:10:04.496] Server  LOG     ✓ Compiled in 120ms
+[00:10:44.575] Browser ERROR   uncaughtError: ReferenceError: handleView is not defined
+[00:11:30.515] Browser ERROR   uncaughtError: ReferenceError: handleView is not defined
+[00:12:22.434] Server  LOG     ✓ Compiled in 258ms
+[00:12:57.150] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:13:01.551] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:16:01.198] Server  LOG     ✓ Compiled in 237ms
+[00:16:02.712] Server  LOG     ✓ Compiled in 75ms
+[00:16:17.096] Server  LOG     ✓ Compiled in 340ms
+[00:16:38.872] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:02.025] Server  LOG     ✓ Compiled in 387ms
+[00:18:20.478] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:20:07.341] Server  LOG     ✓ Compiled in 296ms
+[00:21:50.097] Server  LOG     ✓ Compiled in 176ms
+[00:21:52.319] Server  LOG     ✓ Compiled in 174ms
+[00:22:04.484] Server  LOG     ✓ Compiled in 143ms
+[00:25:16.900] Server  LOG     ✓ Compiled in 216ms
+[00:25:18.794] Server  LOG     ✓ Compiled in 53ms
+[00:25:20.859] Server  LOG     ✓ Compiled in 72ms
+[00:26:15.537] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:31:55.548] Server  LOG     ✓ Compiled in 77ms
+[00:31:59.276] Server  LOG     ✓ Compiled in 191ms
+[00:32:06.314] Server  LOG     ✓ Compiled in 85ms
+[00:32:31.372] Server  LOG     ✓ Compiled in 92ms
+[00:32:35.939] Server  LOG     ✓ Compiled in 82ms
+[00:32:39.435] Server  LOG     ✓ Compiled in 140ms
+[00:32:41.367] Server  LOG     ✓ Compiled in 45ms
+[00:34:34.564] Server  LOG     ✓ Compiled in 224ms
